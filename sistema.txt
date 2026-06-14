@@ -1,0 +1,6 @@
+Qué información muestra cada comando:
+- uname -a: Muestra información detallada del sistema operativo, como el nombre del kernel, versión, fecha de compilación y arquitectura del procesador.
+- whoami: Muestra el nombre del usuario que está actualmente usando la terminal.
+
+Por qué es útil conocer información del sistema cuando se administra un servidor:
+Es útil porque al administrar un servidor necesitamos saber qué sistema operativo y versión está corriendo para aplicar actualizaciones correctas, instalar software compatible y detectar posibles problemas de compatibilidad o seguridad. Saber el usuario activo también ayuda a controlar permisos y evitar ejecutar comandos peligrosos con privilegios incorrectos.

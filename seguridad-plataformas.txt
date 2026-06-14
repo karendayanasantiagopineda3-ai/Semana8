@@ -1,0 +1,5 @@
+1. No exponer datos personales de los usuarios como cedulas, direcciones o telefonos
+2. Proteger credenciales usando cifrado de contraseñas y autenticacion en dos pasos
+3. Usar conexiones seguras HTTPS para que la informacion viaje encriptada
+4. Registrar accesos y actividad para detectar intentos de intrusion
+5. Limitar acceso a informacion sensible solo a usuarios con permisos autorizados
